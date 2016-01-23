@@ -9,6 +9,7 @@ skin\frontend\lp\default\images\bkg_body.gif
 ![bkg_body](https://cloud.githubusercontent.com/assets/15145159/11774430/b7d972e4-a23d-11e5-9bde-f81ea5f1a05d.gif)
 
 skin\frontend\lp\default\images\dropdown-arrow.png
+
 ![dropdown-arrow](https://cloud.githubusercontent.com/assets/15145159/11774453/1475352e-a23e-11e5-9315-bad0f8071c58.png)
 
 skin\frontend\lp\default\images\b1.png
